@@ -6,6 +6,14 @@ A Mac storage cleaner. Clear junk, remove apps you never open, find large old fi
 
 [![MacCleanApp showing unused apps](https://maccleanapp.com/images/maccleanapp-unused-apps-uninstaller.webp)](https://maccleanapp.com/)
 
+## [MacCleanApp 2.3.4](https://maccleanapp.com/about/#whats-new)
+
+Open **Files → Disk usage** to browse folders by size, search for large files and see which locations the scan skipped. Check the full path before removing a file or folder. **Move to Trash** lets you put it back.
+
+Press **⌘6** to open AI Storage in the main window. You can keep using the other sections while it scans.
+
+[Download the universal installer](https://maccleanapp.com/) · [SHA-256 checksum](https://maccleanapp.com/downloads/MacCleanApp-2.3.4-Universal.dmg.sha256)
+
 ## Guides
 
 - [How to find unused apps on Mac](https://maccleanapp.com/mac-app-uninstaller/)
