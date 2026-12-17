@@ -6,13 +6,13 @@ A Mac storage cleaner. Clear junk, remove apps you never open, find large old fi
 
 [![MacCleanApp showing unused apps](https://maccleanapp.com/images/maccleanapp-unused-apps-uninstaller.webp)](https://maccleanapp.com/)
 
-## [MacCleanApp 2.3.5](https://maccleanapp.com/about/#whats-new)
+## [MacCleanApp 2.3.6](https://maccleanapp.com/about/#whats-new)
 
-**Files → By size & age** now includes large files found by Disk usage. Search by name or path and sort videos, recordings and project exports alongside files from the quick scan folders.
+If macOS denies a confirmed **Move to Trash** in Apps, MacCleanApp can now ask Finder to move the reviewed app for you. macOS may ask for permission to control Finder and for administrator approval.
 
-Choose **Review** to inspect an additional personal file individually. Protected files stay locked. Neither group is added to a bulk selection.
+If you cancel or the move can’t be confirmed, the app’s selected support files stay in place. A failed move never triggers permanent deletion.
 
-[Download the universal installer](https://maccleanapp.com/) · [SHA-256 checksum](https://maccleanapp.com/downloads/MacCleanApp-2.3.5-Universal.dmg.sha256)
+[Download the universal installer](https://maccleanapp.com/) · [SHA-256 checksum](https://maccleanapp.com/downloads/MacCleanApp-2.3.6-Universal.dmg.sha256)
 
 ## Guides
 
